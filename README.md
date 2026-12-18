@@ -2,7 +2,7 @@
 
 Bu depo, **"Frontend'de Test Yazmak: Unit, Integration ve E2E"** YouTube videomun kaynak kodlarını içermektedir. Video boyunca adım adım yazdığımız test senaryolarını burada inceleyebilirsiniz.
 
-📺 **Videoyu İzle:** [Video Linki Buraya Gelecek]
+📺 **Videoyu İzle:** [Frontend Testing Amelelik mi, Gereklilik mi?](https://youtu.be/Uhg-9dFxrdM)
 
 ## 🛠️ Neler Var?
 - **Unit Testing:** Vitest ile fonksiyonel testler.
